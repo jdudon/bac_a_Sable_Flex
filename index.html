@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;400;700&display=swap" rel="stylesheet">
+    <title>Bac à sable FlexBox</title>
+</head>
+
+<body>
+    <h1>Boites en flex</h1>
+    <section class="blackSection">
+        <h2>Conteneur - Parent</h2>
+        <div class="container">
+            <div class="box">
+                <p>Box - enfant</p>
+            </div>
+            <div class="box" id="verticaltest">
+                <p>Box - enfant</p>
+            </div>
+            <div class="box">
+                <p>Box - enfant</p>
+            </div>
+            <div class="box red">
+                <p>Box - enfant</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="orangeSection">
+        <h2>Conteneur Divisé - Parent</h2>
+
+        <div class="dividedContainer">
+            <section>
+                <h3>Partie gauche - Parent de Box mais enfant de Conteneur Divisé</h3>
+                <div class="left">
+                    <div class="box">
+                        <p>Box - enfant</p>
+                    </div>
+                    <div class="box">
+                        <p>Box - enfant</p>
+                    </div>
+                    <div class="box">
+                        <p>Box - enfant</p>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <h3>Partie droite - Parent de Box mais enfant de Conteneur Divisé</h3>
+                <div class="right">
+                    <div class="box">
+                        <p>Box - enfant</p>
+                    </div>
+                    <div class="box">
+                        <p>Box - enfant</p>
+                    </div>
+                    <div class="box">
+                        <p>Box - enfant</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+
+    <section class="ressources">
+        <h4>Quelques ressources</h4>
+        <ul>
+            <li>Guide Flexbox: <a
+                    href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/">https://css-tricks.com/snippets/css/a-guide-to-flexbox/</a>
+            </li>
+            <li>Jeu des grenouilles: 
+                <a href="https://flexboxfroggy.com/#fr">https://flexboxfroggy.com/#fr</a>
+            </li>
+            <li>Documentation officielle: 
+                <a href="https://developer.mozilla.org/fr/docs/Learn/CSS/CSS_layout/Flexbox">https://developer.mozilla.org/fr/docs/Learn/CSS/CSS_layout/Flexbox</a>
+            </li>
+        </ul>
+    </section>
+
+</body>
+
+</html>
